@@ -9,5 +9,5 @@
 Work in Progress <br>
 Art by Claire Miller <br>
 <a href="https://claieart.wixsite.com/claieart"><b>claieart.wixsite.com/claieart</b></a>
-</b> <br><br>
+<br><br>
 
