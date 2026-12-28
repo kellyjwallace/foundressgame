@@ -1,6 +1,3 @@
 theme: jekyll-theme-cayman
 title: Foundress of Fernbank
 description: Foundress Game
-domain: foundressgame.github.io       # if you want to force HTTPS, specify the domain without the http at the start, e.g. example.com
-url: https://foundressgame.github.io  # the base hostname and protocol for your site, e.g. http://example.com
-baseurl: /Foundress-Game/      # place folder name if the site is served in a subfolder
