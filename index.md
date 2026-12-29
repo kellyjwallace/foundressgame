@@ -7,7 +7,5 @@
 <p><center><img src="/images/startscreen.png" width="800"> </center></p>
 
 Work in Progress <br>
-Art by Claire Miller <br>
-<a href="https://claieart.wixsite.com/claieart"><b>claieart.wixsite.com/claieart</b></a>
 <br><br>
 
