@@ -7,5 +7,3 @@
 A Work in Progress! <br>	
 <p><center><img src="{{ '/images/startscreen.png' | relative_url }}" width = "800"></center></p>
 
-<br><br>
-
