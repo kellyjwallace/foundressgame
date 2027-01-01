@@ -1,4 +1,5 @@
 theme: jekyll-theme-cayman
 title: The Foundress of Fernbank
 description: a point and click mystery game
-baseurl: "/foundressgame"
+baseurl: ""
+url: "https://yourdomain.com"
